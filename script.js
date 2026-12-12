@@ -3,10 +3,10 @@ const albums = document.querySelectorAll('.album');
 
 buttons.forEach(function(button) {
   button.addEventListener('click', function() {
-    const selected = button.getAttribute('decade');
+    const selected = button.getAttribute('data-decade');
 
     albums.forEach(function(album) {
-      if (selected === 'all' || album.getAttribute('decade') === selected) {
+      if (selected === 'all' || album.getAttribute('data-decade') === selected) {
         album.style.display = '';
       } else {
         album.style.display = 'none';
